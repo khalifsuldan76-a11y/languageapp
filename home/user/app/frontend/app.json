@@ -1,0 +1,37 @@
+{
+    "expo": {
+        "name": "VoiceTranslate",
+        "slug": "voice-translate",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/images/icon.png",
+        "scheme": "voicetranslate",
+        "userInterfaceStyle": "dark",
+        "newArchEnabled": true,
+        "splash": {
+            "backgroundColor": "#0f172a"
+        },
+        "ios": {
+            "supportsTablet": true,
+            "infoPlist": {
+                "NSMicrophoneUsageDescription": "This app needs microphone access for voice translation"
+            }
+        },
+        "android": {
+            "adaptiveIcon": {
+                "backgroundColor": "#0f172a"
+            },
+            "permissions": [
+                "android.permission.RECORD_AUDIO"
+            ]
+        },
+        "web": {
+            "bundler": "metro",
+            "output": "static"
+        },
+        "plugins": [
+            "expo-router",
+            "expo-audio"
+        ]
+    }
+}

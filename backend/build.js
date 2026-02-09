@@ -1,0 +1,17 @@
+// Paste your code here
+import { build } from 'esbuild';
+
+await build({
+    entryPoints: ['src/index.ts'],
+    bundle: true,
+    platform: 'node',
+    target: 'node20',
+    format: 'esm',
+    outfile: 'dist/index.js',
+    external: ['@libsql/client', 'hono'],
+    sourcemap: true,
+    minify: true,
+    logLevel: 'info',
+});
+
+console.log('Build complete!');
